@@ -1,0 +1,21 @@
+# Ambiente virtual do Python (recriado com: pip install -r requirements.txt)
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Saída do PyInstaller / Inno Setup (recriada com: build.bat)
+build/
+dist/
+installer_output/
+
+# Backups e lixo do Windows
+*.bak
+desktop.ini
+Thumbs.db
+
+# Configurações locais e logs (têm caminhos e e-mail da máquina)
+config.json
+*.log

@@ -1,0 +1,11 @@
+# Versões validadas em Python 3.14.7 (64-bit) + Chrome 158 — Windows 11.
+# Travadas porque o app é empacotado em .exe: build reproduzível.
+selenium==4.54.0
+customtkinter==6.0.0
+openpyxl==3.1.5
+xlrd==2.0.2
+pypdf==7.1.1
+keyring==25.7.0
+pywin32-ctypes==0.2.3   # backend do keyring no Windows (--hidden-import win32ctypes.core)
+pillow==13.0.0
+pyinstaller==6.22.3     # 6.16+ é o mínimo com suporte a Python 3.14
